@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <title>Entre Estrelas e Oceanos 💜</title>
+  <link rel="stylesheet" href="an.css">
+</head>
+<body>
+
+  <div class="sky" id="sky"></div>
+  <div class="ambient-glow"></div>
+
+  <button id="musicButton" class="music-button" aria-label="Pausar música" hidden>
+    ♫
+  </button>
+
+  <!-- ABERTURA -->
+  <main>
+    <section class="scene active" id="intro">
+      <div class="intro-content">
+        <span class="eyebrow">UMA HISTÓRIA ESPECIAL</span>
+        <div class="moon">☾</div>
+        <p class="small-line">Tudo começou numa sexta-feira qualquer...</p>
+        <h1>Entre Estrelas<br><span>e Oceanos</span></h1>
+        <p class="intro-text">
+          Em 2023, um encontro inesperado começou uma história
+          que merece ser lembrada.
+        </p>
+        <button class="main-button" id="startButton">
+          Começar nossa jornada <span>→</span>
+        </button>
+        <p class="signature">Uma pequena homenagem à nossa amizade.</p>
+      </div>
+    </section>
+
+    <!-- MAPA -->
+    <section class="scene" id="map">
+      <div class="scene-content">
+        <span class="eyebrow">NOSSA CONSTELAÇÃO</span>
+        <h2>Algumas histórias<br>merecem ser descobertas.</h2>
+        <p class="description">
+          Toque nas estrelas e descubra cada capítulo.
+        </p>
+
+        <div class="constellation">
+          <svg class="star-lines" viewBox="0 0 320 300" preserveAspectRatio="none" aria-hidden="true">
+            <path class="seg" d="M54 66 L154 27" />
+            <path class="seg" d="M154 27 L259 96" />
+            <path class="seg" d="M259 96 L205 207" />
+            <path class="seg" d="M205 207 L90 243" />
+            </svg>
+
+          <button class="star-point unlocked" data-chapter="0"
+            style="--x:17%;--y:22%" aria-label="Primeira estrela">
+            <span>✦</span><small>O começo</small>
+          </button>
+
+          <button class="star-point locked" data-chapter="1"
+            style="--x:48%;--y:9%" aria-label="Segunda estrela">
+            <span>✦</span><small>O que ficou</small>
+          </button>
+
+          <button class="star-point locked" data-chapter="2"
+            style="--x:81%;--y:32%" aria-label="Terceira estrela">
+            <span>✦</span><small>Mesmo longe</small>
+          </button>
+
+          <button class="star-point locked" data-chapter="3"
+            style="--x:64%;--y:69%" aria-label="Quarta estrela">
+            <span>✦</span><small>Novo ano</small>
+          </button>
+
+          <button class="star-point locked" data-chapter="4"
+            style="--x:28%;--y:81%" aria-label="Quinta estrela">
+            <span>✦</span><small>Muito céu</small>
+          </button>
+        </div>
+
+        <p class="progress-label" id="progressLabel">
+          1 de 5 estrelas descobertas
+        </p>
+      </div>
+    </section>
+
+    <!-- CAPÍTULOS -->
+    <section class="scene" id="chapter">
+      <div class="chapter-content">
+        <span class="eyebrow" id="chapterNumber">CAPÍTULO 01</span>
+        <div class="chapter-symbol">✧</div>
+        <h2 id="chapterTitle"></h2>
+        <div class="gold-line"></div>
+        <div class="chapter-text" id="chapterText"></div>
+
+  
+<div class="memory-photo" id="memoryPhoto" hidden>
+  <figure>
+    <img id="memoryImage" src="" alt="Uma lembrança especial">
+    <figcaption id="memoryCaption"></figcaption>
+  </figure>
+</div>
+
+
+        <button class="main-button" id="continueButton">
+          Continuar jornada <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- OCEANO -->
+    <section class="scene ocean-scene" id="ocean">
+      <div class="ocean-glow"></div>
+      <div class="ocean-content">
+        <span class="eyebrow">UM OUTRO UNIVERSO</span>
+        <h2>Há beleza até<br>no fundo do oceano.</h2>
+        <p class="description">
+          Algumas coisas que tornam uma pessoa especial
+          permanecem na memória, mesmo quando o tempo passa.
+        </p>
+
+        <div class="mermaid-frame">
+          <img src="assets/sereia.jpg" alt="Uma sereia sob a luz do oceano">
+        </div>
+
+        <p class="mermaid-caption">
+          Um pequeno detalhe inspirado em algo que você gosta.
+        </p>
+
+        <button class="main-button" id="oceanContinue">
+          Ver o final <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- LUZES -->
+    <section class="scene" id="lights">
+      <div class="scene-content">
+        <span class="eyebrow">O QUE ILUMINA</span>
+        <h2>Quatro luzes<br>dessa amizade.</h2>
+        <p class="description">Toque em cada uma para acender.</p>
+        <div class="lanterns">
+          <button class="lantern" data-msg="Aquelas bobagens que só fazem sentido pra gente, e que salvam um dia sem graça.">Brincadeiras</button>
+          <button class="lantern" data-msg="Às vezes meia palavra basta pra um entender o outro.">Cumplicidade</button>
+          <button class="lantern" data-msg="Nos dias ruins, saber que tem alguém disposto a ouvir já ajuda muito.">Apoio</button>
+          <button class="lantern" data-msg="Por cada conversa, cada risada e cada vez que você esteve por aqui: obrigado.">Gratidão</button>
+        </div>
+        <p class="lantern-text" id="lanternText" aria-live="polite">Cada luz guarda um recado.</p>
+        <button class="main-button" id="lightsContinue">Ver a última estrela <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="scene final-scene" id="final">
+      <div class="final-content">
+        <span class="eyebrow">A ÚLTIMA ESTRELA</span>
+        <div class="final-star">✦</div>
+        <h2>Que o próximo capítulo<br>seja incrível.</h2>
+
+        <p>
+          Obrigado por fazer parte da minha história.
+          Espero que 2027 traga motivos para sorrir,
+          sonhos realizados e muitas coisas boas.
+        </p>
+
+        <p>
+          Não importa quantas páginas o próximo ano tenha,
+          espero que algumas delas ainda reservem espaço
+          para nossas histórias.
+        </p>
+
+        <p>
+          Você conquistou um lugar importante na minha caminhada. Que a gente
+          siga rindo das mesmas bobagens e se apoiando quando precisar.
+        </p>
+
+        <h3>Feliz 2027, Parceirinha! 💜</h3>
+        <p class="signature">Com carinho e torcida sincera.</p>
+
+        <button class="text-button" id="restartButton">
+          ↺ Reviver essa jornada
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/music.mp3" loop preload="none"></audio>
+
+  <script src="an.js"></script>
+</body>
+</html>
